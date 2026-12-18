@@ -16,6 +16,7 @@ async def summarize_workorder(
             detail="Groq API key is not configured"
         )
 
+
     url = (
         "https://api.groq.com/openai/v1/chat/completions"
     )
